@@ -1,4 +1,4 @@
-const CACHE = 'phoenix-v24';
+const CACHE = 'phoenix-v25';
 const ASSETS = ['./', './index.html', './manifest.json', './icon.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));
